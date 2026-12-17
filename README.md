@@ -1,3 +1,5 @@
+<img src="images/banner.png" alt="Player List HUD: a cleaner Tab list for Minecraft Java servers">
+
 # Player List HUD
 
 A Minecraft Java plugin for Paper servers. It tidies up the Tab list and adds a player menu with pages and search.
@@ -13,12 +15,18 @@ Players don't need to install anything.
 - Ranks in front of names, with the highest ranks first
 - Sorted by name or by ping
 
+<img src="images/tab-list.png" alt="The Tab list with ranks, ping and the player count">
+
 **Player menu (`/players`)**
 
 - A head for every player, with their ping
 - 45 players on each page, so it still works when the Tab list is full
 - Search by gamertag
 - Updates while it's open
+
+<img src="images/player-menu.png" alt="The player menu with a head for each player">
+
+These pictures are drawn previews with made-up players, so it may look slightly different in the game.
 
 Vanished players stay hidden from anyone who isn't allowed to see them.
 
