@@ -1,0 +1,24 @@
+name: PlayerListHUD
+version: "${version}"
+main: info.xcharlottex.playerlisthud.PlayerListHud
+api-version: "26.3"
+author: xCh4rL0ttEx
+website: https://xcharlottex.info
+description: A cleaner Tab list, plus a player menu with pages and search
+commands:
+  players:
+    description: Open the player list, or search it
+    usage: /players [gamertag]
+    aliases: [plist]
+    permission: playerlisthud.menu
+  playerlisthud:
+    description: Reload the config
+    usage: /playerlisthud reload
+    permission: playerlisthud.reload
+permissions:
+  playerlisthud.menu:
+    description: Use /players
+    default: true
+  playerlisthud.reload:
+    description: Use /playerlisthud reload
+    default: op

@@ -1,0 +1,62 @@
+# Player List HUD
+
+A Minecraft Java plugin for Paper servers. It tidies up the Tab list and adds a player menu with pages and search.
+
+Players don't need to install anything.
+
+## What it does
+
+**Tab list**
+
+- Server name and player count at the top
+- Your ping and the server's TPS at the bottom
+- Ranks in front of names, with the highest ranks first
+- Sorted by name or by ping
+
+**Player menu (`/players`)**
+
+- A head for every player, with their ping
+- 45 players on each page, so it still works when the Tab list is full
+- Search by gamertag
+- Updates while it's open
+
+Vanished players stay hidden from anyone who isn't allowed to see them.
+
+## Installing
+
+You need a [Paper](https://papermc.io) 26.3 server with Java 25.
+
+1. Put the plugin's `.jar` in your server's `plugins` folder
+2. Restart the server
+3. Edit `plugins/PlayerListHUD/config.yml`, then run `/playerlisthud reload`
+
+## Commands
+
+| Command | What it does | Who can use it |
+|---|---|---|
+| `/players` | Opens the menu | Everyone |
+| `/players <gamertag>` | Opens it with a search | Everyone |
+| `/playerlisthud reload` | Reloads the config | Operators |
+
+## Ranks
+
+Ranks are in `config.yml`, highest first. Give one to a player with the permission `playerlisthud.rank.<name>`, for example `playerlisthud.rank.vip`. Operators get the top rank.
+
+## Building it
+
+You need Java 25.
+
+```
+./gradlew build
+```
+
+The `.jar` will be in `build/libs`. GitHub also builds it after every change, and you can download it from the Actions tab.
+
+## Good to know
+
+- Another plugin that changes the Tab list, like TAB, will clash with this one
+- Player heads and ping bars in the Tab list come from Minecraft itself
+
+Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+
+See [LICENSE](LICENSE) for what you can do with the code.

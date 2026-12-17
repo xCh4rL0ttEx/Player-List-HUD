@@ -1,0 +1,28 @@
+# Shown at the top of the list and the menu
+server-name: "My Server"
+
+# How often the list updates, in seconds
+update-seconds: 2
+
+# You can use: <server> <online> <max> <player> <ping> <tps>
+# Colours look like <gray>, <white>, <bold> or <#c084fc>
+header:
+  - ""
+  - "<white><bold><server></bold>"
+  - "<gray><online> players"
+  - ""
+footer:
+  - ""
+  - "<gray>Ping: <ping>  <dark_gray>|  <gray>TPS: <tps>"
+  - "<dark_gray>/players to search"
+  - ""
+
+# name = A to Z, ping = best connection first
+sort: name
+
+# Top rank first. Give a rank with the permission playerlisthud.rank.<name>
+# Server operators count as having all of them, so they get the top one
+ranks:
+  admin: "<red>[Admin]</red> "
+  mod: "<aqua>[Mod]</aqua> "
+  vip: "<gold>[VIP]</gold> "
