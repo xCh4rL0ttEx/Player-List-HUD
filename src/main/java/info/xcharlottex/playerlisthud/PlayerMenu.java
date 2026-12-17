@@ -62,7 +62,7 @@ final class PlayerMenu implements InventoryHolder {
         if (page < pages - 1) inventory.setItem(NEXT, item(Material.ARROW, white("Next page")));
         inventory.setItem(SEARCH, item(Material.COMPASS, white("Search for a player")));
         inventory.setItem(INFO, item(Material.PAPER,
-                white(found.size() + (found.size() == 1 ? " player" : " players")),
+                white(Pages.players(found.size())),
                 gray("Page " + (page + 1) + " of " + pages)));
         if (!search.isBlank()) {
             inventory.setItem(CLEAR, item(Material.BARRIER, white("Clear search"), gray("Showing: " + search)));

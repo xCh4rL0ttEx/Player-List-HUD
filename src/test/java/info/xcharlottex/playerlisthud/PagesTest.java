@@ -41,6 +41,13 @@ class PagesTest {
     }
 
     @Test
+    void countsOnePlayerProperly() {
+        assertEquals("0 players", Pages.players(0));
+        assertEquals("1 player", Pages.players(1));
+        assertEquals("37 players", Pages.players(37));
+    }
+
+    @Test
     void pingBarsMatchTheGame() {
         assertEquals(5, Ping.bars(0));
         assertEquals(4, Ping.bars(150));

@@ -24,6 +24,10 @@ final class Pages {
         return items.subList(from, Math.min(from + perPage, items.size()));
     }
 
+    static String players(long count) {
+        return count + (count == 1 ? " player" : " players");
+    }
+
     static boolean matches(String name, String search) {
         return name.toLowerCase(Locale.ROOT).contains(search.trim().toLowerCase(Locale.ROOT));
     }

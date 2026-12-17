@@ -4,17 +4,18 @@ server-name: "My Server"
 # How often the list updates, in seconds
 update-seconds: 2
 
-# You can use: <server> <online> <max> <player> <ping> <tps>
+# You can use: <server> <players> <online> <max> <player> <ping> <tps>
+# <players> is the count with the word, like "1 player" or "37 players"
 # Colours look like <gray>, <white>, <bold> or <#c084fc>
 header:
   - ""
   - "<white><bold><server></bold>"
-  - "<gray><online> players"
+  - "<gray><players>"
   - ""
 footer:
   - ""
-  - "<gray>Ping: <ping>  <dark_gray>|  <gray>TPS: <tps>"
-  - "<dark_gray>/players to search"
+  - "<gray>Ping: <ping>  |  TPS: <tps>"
+  - "<gray>/players to search"
   - ""
 
 # name = A to Z, ping = best connection first
