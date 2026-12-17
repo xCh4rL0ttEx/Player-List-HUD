@@ -34,9 +34,10 @@ Vanished players stay hidden from anyone who isn't allowed to see them.
 
 You need a [Paper](https://papermc.io) 26.3 server with Java 25.
 
-1. Put the plugin's `.jar` in your server's `plugins` folder
-2. Restart the server
-3. Edit `plugins/PlayerListHUD/config.yml`, then run `/playerlisthud reload`
+1. Download the `.jar` from [Releases](https://github.com/xCh4rL0ttEx/Player-List-HUD/releases)
+2. Put it in your server's `plugins` folder
+3. Restart the server
+4. Edit `plugins/PlayerListHUD/config.yml`, then run `/playerlisthud reload`
 
 ## Commands
 
