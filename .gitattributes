@@ -1,5 +1,6 @@
 # languages GitHub should count
 *.java linguist-detectable
+*.kt linguist-detectable
 # build files, not part of the plugin
 *.gradle.kts linguist-vendored
 gradlew linguist-vendored

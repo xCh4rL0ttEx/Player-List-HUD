@@ -5,6 +5,8 @@ api-version: "26.3"
 author: xCh4rL0ttEx
 website: https://xcharlottex.info
 description: A cleaner Tab list, plus a player menu with pages and search
+libraries:
+  - org.jetbrains.kotlin:kotlin-stdlib:${kotlin}
 commands:
   players:
     description: Open the player list, or search it
