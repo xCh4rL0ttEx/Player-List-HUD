@@ -23,7 +23,7 @@ class PlayerMenu(private val plugin: PlayerListHud, private val viewer: Player, 
         const val NEXT = 53
     }
 
-    private val inventory: Inventory = Bukkit.createInventory(this, PER_PAGE + 9, Component.text(plugin.settings().serverName()))
+    private val inventory: Inventory = Bukkit.createInventory(this, PER_PAGE + 9, plugin.settings().serverName())
     private var page = 0
 
     init {

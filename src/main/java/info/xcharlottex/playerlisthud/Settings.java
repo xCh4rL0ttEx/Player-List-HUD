@@ -2,6 +2,7 @@ package info.xcharlottex.playerlisthud;
 
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.minimessage.MiniMessage;
+import net.kyori.adventure.text.serializer.legacy.LegacyComponentSerializer;
 import org.bukkit.configuration.ConfigurationSection;
 import org.bukkit.configuration.file.FileConfiguration;
 import org.bukkit.entity.Player;
@@ -10,7 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /** Everything read from config.yml. */
-record Settings(String serverName, long updateTicks, String header, String footer, boolean sortByPing, List<Rank> ranks) {
+record Settings(Component serverName, long updateTicks, String header, String footer, boolean sortByPing, List<Rank> ranks) {
 
     static final String RANK_PERMISSION = "playerlisthud.rank.";
 
@@ -27,12 +28,18 @@ record Settings(String serverName, long updateTicks, String header, String foote
             }
         }
         return new Settings(
-                config.getString("server-name", "My Server"),
+                coloured(config.getString("server-name", "My Server")),
                 Math.max(1, config.getInt("update-seconds", 2)) * 20L,
                 String.join("<newline>", config.getStringList("header")),
                 String.join("<newline>", config.getStringList("footer")),
                 "ping".equalsIgnoreCase(config.getString("sort")),
                 List.copyOf(ranks));
+    }
+
+    /** Reads colours like <red> or <#c084fc>. Old § codes still work. */
+    static Component coloured(String text) {
+        if (text.indexOf('§') >= 0) return LegacyComponentSerializer.legacySection().deserialize(text);
+        return MiniMessage.miniMessage().deserialize(text);
     }
 
     /** 0 is the top rank, players without one come after the last. */

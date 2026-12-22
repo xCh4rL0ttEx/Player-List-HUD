@@ -70,7 +70,7 @@ final class TabList {
     private static TagResolver values(Settings settings, Player viewer) {
         long online = Bukkit.getOnlinePlayers().stream().filter(p -> p.equals(viewer) || viewer.canSee(p)).count();
         return TagResolver.resolver(
-                Placeholder.unparsed("server", settings.serverName()),
+                Placeholder.component("server", settings.serverName()),
                 Placeholder.unparsed("players", Pages.players(online)),
                 Placeholder.unparsed("online", Long.toString(online)),
                 Placeholder.unparsed("max", Integer.toString(Bukkit.getMaxPlayers())),

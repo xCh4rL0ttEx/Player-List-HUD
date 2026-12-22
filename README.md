@@ -47,6 +47,14 @@ You need a [Paper](https://papermc.io) 26.3 server with Java 25.
 | `/players <gamertag>` | Opens it with a search | Everyone |
 | `/playerlisthud reload` | Reloads the config | Operators |
 
+## Colours
+
+Colours work in `server-name`, `header`, `footer` and `ranks`. Use names like `<gray>` or hex codes like `<#c084fc>`:
+
+```yaml
+server-name: "<#2e6f40>My <gray>Server"
+```
+
 ## Ranks
 
 Ranks are in `config.yml`, highest first. Give one to a player with the permission `playerlisthud.rank.<name>`, for example `playerlisthud.rank.vip`. Operators get the top rank.

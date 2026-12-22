@@ -1,4 +1,5 @@
 # Shown at the top of the list and the menu
+# Colours work here too, like "<#2e6f40>My <gray>Server"
 server-name: "My Server"
 
 # How often the list updates, in seconds
